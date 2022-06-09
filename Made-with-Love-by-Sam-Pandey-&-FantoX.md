@@ -1,1 +1,0 @@
-A Whatsapp Bot which can do many cool tasks at your fingertips
