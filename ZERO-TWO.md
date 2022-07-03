@@ -262,12 +262,6 @@ npm start
 ```
 
 - `Thank me later.`
-  
- [![](https://img.shields.io/badge/Zero--Two--MD-Hosting%20Process%20Video-brightgreen)](https://youtu.be/PZAz6pJcC8I)
-  
- [![Run on Repl.it](https://repl.it/badge/github/fantox001/ZERO-TWO-MD)](https://replit.com/@sampandey/Zero-Two)
-
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Sampandey001/Zero-Two-Md)
 
 ## Whatsapp Group
 
@@ -275,7 +269,6 @@ npm start
 
 <a href="https://chat.whatsapp.com/Bl2F9UTVU4CBfZU6eVnrbCl"><img src="https://img.shields.io/badge/Join Group-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
 
-## This bot is mainly created on prefix - if you change this buttons will not work
 
 ## Here is List of Commands Avilable in Zero Two 
   <details>
@@ -501,14 +494,3 @@ npm start
 
 ![A SCREENSHOT OF session.sam.json](https://user-images.githubusercontent.com/104565822/172769909-a780236b-ac09-4ccf-acb6-0e120266ea65.png)
                                                                                                                                              
-![Run on Repl.it](https://repl.it/badge/github/SamPandey001/ZERO-TWO-MD)(https://replit.com/@sampandey/Zero-Two-Md?v=1)
-
-##  How to Bot Deploy On Heroku
-- First Fork The Repository from Original source and stay updated with Main Branch.
-- After Forking Star 🌟 is too🙂
-- Upload previous scanned file session.sam.json
-- Tap on Deploy On Heroku button and change SamPandey001 to your GitHub username like https://github.com/sampandey001/Zero-Two-Md to https://github.com/username/Zero-Two-Md and Hit Enter
-- Give it app Name and Click on Deploy
-- Turn On Dynos
--Enjoy 
-
