@@ -16,3 +16,8 @@
 - iplookup - Runs iplookup on given up
 - series- shows series info
 - wiki - gives Wikipedia Info 
+- trt - translates replied message into desired language.
+- ytmp3 - Downloads mp3 from Yt Link
+- ytmp4 - downloads mp4 from Yt Link
+- tts - Converts text into Speed(voice)
+
