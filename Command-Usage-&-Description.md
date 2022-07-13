@@ -14,7 +14,7 @@
 - song - sends song from YouTube
 - iginfo- Shows your insta info
 - iplookup - Runs iplookup on given up
-- series- shows series info
+- imdb - shows series info from IMDB
 - wiki - gives Wikipedia Info 
 - trt - translates replied message into desired language.
 - ytmp3 - Downloads mp3 from Yt Link
