@@ -35,7 +35,7 @@
 - disable nsfw - Use this command to disable NSFW commands to your group
 - join - Only for owner to command bot to join a group using link (Example: `-join <group link>`)
 - leave - To command bot to leave the group
-- magnet - To search a term on Torrent (Example: )
+- magnet - To search a term on Torrent (Example: `-magnet GTA 5`)
 - vote
 - glink
 - profile
