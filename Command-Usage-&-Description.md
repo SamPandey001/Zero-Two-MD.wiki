@@ -36,14 +36,13 @@
 - join - Only for owner to command bot to join a group using link (Example: `-join <group link>`)
 - leave - To command bot to leave the group
 - magnet - To search a term on Torrent (Example: `-magnet GTA 5`)
-- vote
-- glink
-- profile
-- listonlie
-- admin
-- movie
-- ebinary
-- dbinary
+- vote - To vote for a particular member (Example: `-vote @taggeduser`)
+- grouplink - To get that particular group link (Bot must be an admin to use that command)
+- profile - To get your WhatsApp profile info
+- listonline / - here - To get the list of online members
+- ebinary - To convert a given message to `Binary` (Example: `-ebinary Hello`) 
+- dbinary - To convert a bot's binary converted message to `ASCII` (Example: `-dbinary 1101000 1100101 1101100 1101100 1101111`) 
+
 
 
 
