@@ -20,24 +20,22 @@
 - ytmp3 - Downloads mp3 from Yt Link
 - ytmp4 - downloads mp4 from Yt Link
 - tts - Converts text into Speech(voice)
-- anime
-- character
-- waifu
-- loli
-- neko
-- highschool and A lot more weeb
-- quotes
-- fact
-- pick
+- anime - To search for info about a particular anime (Example: `-anime naruto`)
+- waifu - To get image of random Waifu (Can be used multiple times using buttons after 1st usage)
+- loli - To get image of random Loli (Can be used multiple times using buttons after 1st usage)
+- neko - To get image of random Neko (Can be used multiple times using buttons after 1st usage)
+- quotes - Sends a random Quote on each use
+- fact - Sends a random Fact on each use
+- pick - To choose someone randomly among group members (Example: `-pick cute` / `-pick lovely` etc.)
 - 7-8 Random Anime
-- 7-8 Reaction Commands
-- Some Nsfw too.
-- kick -
-- enable nsfw -
-- desable nsfw -
-- join -
-- leave -
-- magnet -
+- 7-8 Reaction Commands (`-cry`, `-pat`, `-kiss`, `-bonk` etc.)
+- Nsfw (Full NSFW list is present on Help section after activating NSFW by `-enable nsfw`)
+- kick - Use this command to kick someone from the group (Example: `-kick @taggeduser`)
+- enable nsfw - Use this command to enable NSFW commands to your group
+- disable nsfw - Use this command to disable NSFW commands to your group
+- join - Only for owner to command bot to join a group using link (Example: `-join <group link>`)
+- leave - To command bot to leave the group
+- magnet - To search a term on Torrent (Example: )
 - vote
 - glink
 - profile
