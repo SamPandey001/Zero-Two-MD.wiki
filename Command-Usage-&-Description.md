@@ -19,5 +19,34 @@
 - trt - translates replied message into desired language.
 - ytmp3 - Downloads mp3 from Yt Link
 - ytmp4 - downloads mp4 from Yt Link
-- tts - Converts text into Speed(voice)
+- tts - Converts text into Speech(voice)
+- anime
+- character
+- waifu
+- loli
+- neko
+- highschool and A lot more weeb
+- quotes
+- fact
+- pick
+- 7-8 Random Anime
+- 7-8 Reaction Commands
+- Some Nsfw too.
+- kick -
+- enable nsfw -
+- desable nsfw -
+- join -
+- leave -
+- magnet -
+- vote
+- glink
+- profile
+- listonlie
+- admin
+- movie
+- ebinary
+- dbinary
+
+
+
 
